@@ -50,7 +50,7 @@ const Navbar = () => {
                     </ul>
                 </div>
                 <div className="navbar-end">
-                    <button className="btn rounded-4xl px-8 font-bold text-[#FFFFFF] bg-[#176AE5]">Emergency</button>
+                    <button className="btn rounded-4xl px-8 font-bold text-[#FFFFFF] bg-[#176AE5] hover:bg-red-500">Emergency</button>
                 </div>
             </div>
         </div>

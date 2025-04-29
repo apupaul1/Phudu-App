@@ -18,6 +18,7 @@ const router = createBrowserRouter([
             {
                 path:'/',
                 Component: Home,
+                loader: ()=> fetch('doctors.json'),
             },
             {
                 path:'/doctor',
