@@ -86,7 +86,7 @@
   {
     "id": 8,
     "image": "https://i.ibb.co.com/KjdSst26/doctor-8.jpg",
-    "name": "Dr. Mahmud Hasan",
+    "name": "Dr. Priya Sarkar",
     "education": "MBBS, MD (Psychiatry) - BSMMU",
     "speciality": "Psychiatrist",
     "experience": "6 years",
@@ -98,7 +98,7 @@
   {
     "id": 9,
     "image": "https://i.ibb.co.com/BHr3dX75/doctor-9.jpg",
-    "name": "Dr. Sadiya Karim",
+    "name": "Dr. Rashedul Alam",
     "education": "MBBS, MS (Neurology) - DMC",
     "speciality": "Neurologist",
     "experience": "13 years",
@@ -110,7 +110,7 @@
   {
     "id": 10,
     "image": "https://i.ibb.co.com/Q3dSLtFf/doctor-10.jpg",
-    "name": "Dr. Rashedul Alam",
+    "name": "Dr. Sadiya Karim",
     "education": "MBBS, MD (Urology) - CMC",
     "speciality": "Urologist",
     "experience": "7 years",
@@ -122,7 +122,7 @@
   {
     "id": 11,
     "image": "https://i.ibb.co.com/C5mGgtbn/doctor-11.jpg",
-    "name": "Dr. Nusrat Jahan",
+    "name": "Dr. Imran Chowdhury",
     "education": "MBBS, MS (Ophthalmology) - RMC",
     "speciality": "Eye Specialist",
     "experience": "9 years",
@@ -134,7 +134,7 @@
   {
     "id": 12,
     "image": "https://i.ibb.co.com/DHxWPhPJ/doctor-12.jpg",
-    "name": "Dr. Imran Chowdhury",
+    "name": "Dr. Nusrat Jahan",
     "education": "MBBS, MD (Oncology) - BSMMU",
     "speciality": "Oncologist",
     "experience": "16 years",

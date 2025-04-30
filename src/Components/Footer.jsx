@@ -4,7 +4,7 @@ import { NavLink } from 'react-router';
 const Footer = () => {
     return (
         <div>
-            <footer className="footer footer-horizontal footer-center bg-[#FFFFFF] text-base-content rounded px-10 py-16">
+            <footer className="footer footer-horizontal footer-center bg-[#FFFFFF] text-base-content rounded px-10 py-20">
             <div className='flex gap-3 items-center'>
                         <img src="https://i.ibb.co.com/XkDBmDbf/logo.png" alt="" className='w-[40px]'/>
                     <a className=" text-3xl font-bold">Phudu</a>
