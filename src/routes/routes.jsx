@@ -18,11 +18,13 @@ const router = createBrowserRouter([
             {
                 path:'/',
                 Component: Home,
-                loader: ()=> fetch('doctors.json'),
+                hydrateFallbackElement: <p>Loading, Please wait.....</p>,
+                loader: ()=> fetch('../doctors.json'),
             },
             {
-                path:'/doctor',
+                path:'/doctor/:id',
                 Component: DoctorDetails,
+                loader:()=> fetch('../doctors.json')
             },
             {
                 path:'/bookings',

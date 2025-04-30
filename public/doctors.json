@@ -1,111 +1,146 @@
 [
-    {
-      "id": 1,
-      "image": "https://i.ibb.co.com/pBx89vyw/doctor-1.jpg",
-      "name": "Dr. Samir Khan",
-      "education": "MBBS, MD (Internal Medicine) - DMC",
-      "speciality": "General Physician",
-      "experience": "10 Years",
-      "registration_number": "REG20250001"
-    },
-    {
-      "id": 2,
-      "image": "https://i.ibb.co.com/tpytjLnN/doctor-2.jpg",
-      "name": "Dr. Ayesha Rahman",
-      "education": "MBBS, MS (Orthopedics) - BSMMU",
-      "speciality": "Orthopedic Surgeon",
-      "experience": "12 Years",
-      "registration_number": "REG20250002"
-    },
-    {
-      "id": 3,
-      "image": "https://i.ibb.co.com/4ngcV6V6/doctor-3.jpg",
-      "name": "Dr. Mohammad Nasir",
-      "education": "MBBS, MD (Cardiology) - CMC",
-      "speciality": "Cardiologist",
-      "experience": "15 Years",
-      "registration_number": "REG20250003"
-    },
-    {
-      "id": 4,
-      "image": "https://i.ibb.co.com/Y4q2Q6YN/doctor-4.jpg",
-      "name": "Dr. Tahmina Sultana",
-      "education": "MBBS, MS (Gynecology & Obstetrics) - RMC",
-      "speciality": "Gynecologist",
-      "experience": "9 Years",
-      "registration_number": "REG20250004"
-    },
-    {
-      "id": 5,
-      "image": "https://i.ibb.co.com/RpsYd09j/doctor-5.jpg",
-      "name": "Dr. Arif Hossain",
-      "education": "MBBS, MD (Dermatology) - SOMC",
-      "speciality": "Dermatologist",
-      "experience": "11 Years",
-      "registration_number": "REG20250005"
-    },
-    {
-      "id": 6,
-      "image": "https://i.ibb.co.com/r2wwDVPT/doctor-6.jpg",
-      "name": "Dr. Nazneen Huda",
-      "education": "MBBS, MS (ENT) - SSMC",
-      "speciality": "ENT Specialist",
-      "experience": "8 Years",
-      "registration_number": "REG20250006"
-    },
-    {
-      "id": 7,
-      "image": "https://i.ibb.co.com/zhKrrLH5/doctor-7.jpg",
-      "name": "Dr. Tariq Aziz",
-      "education": "MBBS, MD (Nephrology) - DMC",
-      "speciality": "Nephrologist",
-      "experience": "13 Years",
-      "registration_number": "REG20250007"
-    },
-    {
-      "id": 8,
-      "image": "https://i.ibb.co.com/KjdSst26/doctor-8.jpg",
-      "name": "Dr. Faria Noor",
-      "education": "MBBS, MS (Pediatrics) - BSMMU",
-      "speciality": "Pediatrician",
-      "experience": "7 Years",
-      "registration_number": "REG20250008"
-    },
-    {
-      "id": 9,
-      "image": "https://i.ibb.co.com/BHr3dX75/doctor-9.jpg",
-      "name": "Dr. Kamrul Islam",
-      "education": "MBBS, MD (Oncology) - CMC",
-      "speciality": "Oncologist",
-      "experience": "14 Years",
-      "registration_number": "REG20250009"
-    },
-    {
-      "id": 10,
-      "image": "https://i.ibb.co.com/Q3dSLtFf/doctor-10.jpg",
-      "name": "Dr. Maliha Hasan",
-      "education": "MBBS, MS (Neurology) - SOMC",
-      "speciality": "Neurologist",
-      "experience": "10 Years",
-      "registration_number": "REG20250010"
-    },
-    {
-      "id": 11,
-      "image": "https://i.ibb.co.com/C5mGgtbn/doctor-11.jpg",
-      "name": "Dr. Rezaul Karim",
-      "education": "MBBS, MS (Urology) - RMC",
-      "speciality": "Urologist",
-      "experience": "16 Years",
-      "registration_number": "REG20250011"
-    },
-    {
-      "id": 12,
-      "image": "https://i.ibb.co.com/DHxWPhPJ/doctor-12.jpg",
-      "name": "Dr. Sadia Afrin",
-      "education": "MBBS, MD (Psychiatry) - SSMC",
-      "speciality": "Psychiatrist",
-      "experience": "6 Years",
-      "registration_number": "REG20250012"
-    }
-  ]
-  
+  {
+    "id": 1,
+    "image": "https://i.ibb.co.com/pBx89vyw/doctor-1.jpg",
+    "name": "Dr. Samir Khan",
+    "education": "MBBS, MD (Internal Medicine) - DMC",
+    "speciality": "General Physician",
+    "experience": "10 years",
+    "registration_number": "REG20250001",
+    "working_place": "Green Life Hospital, Dhaka",
+    "availability": ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday"],
+    "consultation_fee": "600 BDT"
+  },
+  {
+    "id": 2,
+    "image": "https://i.ibb.co.com/tpytjLnN/doctor-2.jpg",
+    "name": "Dr. Ayesha Rahman",
+    "education": "MBBS, MS (Orthopedics) - BSMMU",
+    "speciality": "Orthopedic Surgeon",
+    "experience": "12 years",
+    "registration_number": "REG20250002",
+    "working_place": "Ibn Sina Hospital, Dhanmondi",
+    "availability": ["Saturday", "Sunday", "Monday", "Tuesday", "Wednesday"],
+    "consultation_fee": "800 BDT"
+  },
+  {
+    "id": 3,
+    "image": "https://i.ibb.co.com/4ngcV6V6/doctor-3.jpg",
+    "name": "Dr. Mohammad Nasir",
+    "education": "MBBS, MD (Cardiology) - CMC",
+    "speciality": "Cardiologist",
+    "experience": "15 years",
+    "registration_number": "REG20250003",
+    "working_place": "Labaid Cardiac Hospital, Dhaka",
+    "availability": ["Sunday", "Monday", "Tuesday"],
+    "consultation_fee": "1000 BDT"
+  },
+  {
+    "id": 4,
+    "image": "https://i.ibb.co.com/Y4q2Q6YN/doctor-4.jpg",
+    "name": "Dr. Tahmina Sultana",
+    "education": "MBBS, MS (Gynecology & Obstetrics) - RMC",
+    "speciality": "Gynecologist",
+    "experience": "9 years",
+    "registration_number": "REG20250004",
+    "working_place": "Popular Diagnostic Center, Shantinagar",
+    "availability": ["Saturday", "Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+    "consultation_fee": "700 BDT"
+  },
+  {
+    "id": 5,
+    "image": "https://i.ibb.co.com/RpsYd09j/doctor-5.jpg",
+    "name": "Dr. Arif Hossain",
+    "education": "MBBS, MD (Dermatology) - SOMC",
+    "speciality": "Dermatologist",
+    "experience": "11 years",
+    "registration_number": "REG20250005",
+    "working_place": "Square Hospital, Dhaka",
+    "availability": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+    "consultation_fee": "750 BDT"
+  },
+  {
+    "id": 6,
+    "image": "https://i.ibb.co.com/r2wwDVPT/doctor-6.jpg",
+    "name": "Dr. Nilufa Yasmin",
+    "education": "MBBS, MD (Pediatrics) - DMC",
+    "speciality": "Pediatrician",
+    "experience": "8 years",
+    "registration_number": "REG20250006",
+    "working_place": "Shishu Hospital, Dhaka",
+    "availability": ["Sunday", "Tuesday", "Thursday"],
+    "consultation_fee": "650 BDT"
+  },
+  {
+    "id": 7,
+    "image": "https://i.ibb.co.com/zhKrrLH5/doctor-7.jpg",
+    "name": "Dr. Rafiq Ahmed",
+    "education": "MBBS, FCPS (ENT) - NICVD",
+    "speciality": "ENT Specialist",
+    "experience": "14 years",
+    "registration_number": "REG20250007",
+    "working_place": "Bangabandhu Sheikh Mujib Medical University",
+    "availability": ["Sunday", "Monday", "Wednesday", "Thursday"],
+    "consultation_fee": "900 BDT"
+  },
+  {
+    "id": 8,
+    "image": "https://i.ibb.co.com/KjdSst26/doctor-8.jpg",
+    "name": "Dr. Mahmud Hasan",
+    "education": "MBBS, MD (Psychiatry) - BSMMU",
+    "speciality": "Psychiatrist",
+    "experience": "6 years",
+    "registration_number": "REG20250008",
+    "working_place": "Mental Health Center, Mirpur",
+    "availability": ["Saturday", "Sunday", "Monday", "Tuesday"],
+    "consultation_fee": "700 BDT"
+  },
+  {
+    "id": 9,
+    "image": "https://i.ibb.co.com/BHr3dX75/doctor-9.jpg",
+    "name": "Dr. Sadiya Karim",
+    "education": "MBBS, MS (Neurology) - DMC",
+    "speciality": "Neurologist",
+    "experience": "13 years",
+    "registration_number": "REG20250009",
+    "working_place": "National Institute of Neurosciences & Hospital",
+    "availability": ["Sunday", "Monday", "Wednesday", "Friday"],
+    "consultation_fee": "950 BDT"
+  },
+  {
+    "id": 10,
+    "image": "https://i.ibb.co.com/Q3dSLtFf/doctor-10.jpg",
+    "name": "Dr. Rashedul Alam",
+    "education": "MBBS, MD (Urology) - CMC",
+    "speciality": "Urologist",
+    "experience": "7 years",
+    "registration_number": "REG20250010",
+    "working_place": "Central Hospital, Dhaka",
+    "availability": ["Saturday", "Monday", "Wednesday", "Thursday"],
+    "consultation_fee": "850 BDT"
+  },
+  {
+    "id": 11,
+    "image": "https://i.ibb.co.com/C5mGgtbn/doctor-11.jpg",
+    "name": "Dr. Nusrat Jahan",
+    "education": "MBBS, MS (Ophthalmology) - RMC",
+    "speciality": "Eye Specialist",
+    "experience": "9 years",
+    "registration_number": "REG20250011",
+    "working_place": "Ispahani Eye Institute, Dhaka",
+    "availability": ["Sunday", "Monday", "Tuesday", "Thursday"],
+    "consultation_fee": "700 BDT"
+  },
+  {
+    "id": 12,
+    "image": "https://i.ibb.co.com/DHxWPhPJ/doctor-12.jpg",
+    "name": "Dr. Imran Chowdhury",
+    "education": "MBBS, MD (Oncology) - BSMMU",
+    "speciality": "Oncologist",
+    "experience": "16 years",
+    "registration_number": "REG20250012",
+    "working_place": "Ahsania Cancer Hospital",
+    "availability": ["Sunday", "Tuesday", "Thursday"],
+    "consultation_fee": "1200 BDT"
+  }
+]
