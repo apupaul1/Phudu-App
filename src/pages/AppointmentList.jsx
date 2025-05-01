@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import List from '../Components/List';
 import { cancelAppointment, getAppointments } from '../utilities';
+import EmptyAppointment from './EmptyAppointment';
 
 const AppointmentList = () => {
      const [displayDoctor, setDisplayDoctor] = useState([])
@@ -13,6 +14,8 @@ const AppointmentList = () => {
         cancelAppointment(id)
         setDisplayDoctor(getAppointments())
      }
+
+     if(displayDoctor.length <1) return <EmptyAppointment></EmptyAppointment>
 
     return (
         <div className='py-12 mx-auto w-11/12 mt-5'>
