@@ -36,6 +36,7 @@ const router = createBrowserRouter([
             {
                 path:'/blogs',
                 Component: Blogs,
+                loader:()=>fetch('../blogs.json'),
             },
 
         ],

@@ -1,0 +1,33 @@
+[
+    {
+      "id": 1,
+      "question": "What is useState and how does it work in React?",
+      "answer": "useState is a React hook that allows you to add state variables to functional components. It returns a stateful value and a function to update it. When you call the update function, the component re-renders with the new state.",
+      "date": "2025-11-12"
+    },
+    {
+      "id": 2,
+      "question": "What is the purpose of useEffect in React?",
+      "answer": "useEffect is a hook that lets you perform side effects in functional components, such as data fetching, event listeners, or manually manipulating the DOM. It runs after render and can be configured to run only when specific dependencies change.",
+      "date": "2025-11-13"
+    },
+    {
+      "id": 3,
+      "question": "What is a custom hook in React and when should you use one?",
+      "answer": "A custom hook is a reusable JavaScript function that starts with 'use' and uses other hooks inside it. Use custom hooks when you want to share common logic (like fetching data or handling forms) between multiple components.",
+      "date": "2025-11-14"
+    },
+    {
+      "id": 4,
+      "question": "Difference between controlled and uncontrolled components? Which one is better?",
+      "answer": "Controlled components have their form data managed by React state, while uncontrolled components rely on the DOM to handle their own state via refs. Controlled components are generally preferred for better control, validation, and integration with React’s data flow.",
+      "date": "2025-11-13"
+    },
+    {
+      "id": 5,
+      "question": "Tell us something about useFormStatus() (explore and explain)",
+      "answer": "useFormStatus() is a React hook that provides the current status of a form submission in server components. It’s useful for managing UI feedback like loading indicators or disabling buttons during form submission. It's part of React Server Actions introduced in newer versions of React.",
+      "date": "2025-11-15"
+    }
+  ]
+  
