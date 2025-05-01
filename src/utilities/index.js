@@ -11,3 +11,9 @@ export const bookAppointment = doctor =>{
     appointments.push(doctor)
     localStorage.setItem('appointments', JSON.stringify(appointments))
 }
+
+export const cancelAppointment = id => {
+    const appointments = getAppointments()
+    const remainingAppointments = appointments.filter(doctor => doctor.id!==id)
+    localStorage.setItem('appointments', JSON.stringify(remainingAppointments))
+}

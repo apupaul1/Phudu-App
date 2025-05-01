@@ -1,6 +1,6 @@
 import React from 'react';
 
-const List = ({doctor}) => {
+const List = ({doctor,handleCancel}) => {
     const {id,image, name, education, speciality, experience, registration_number,availability=[]} = doctor || {}
 
     return (
@@ -14,7 +14,7 @@ const List = ({doctor}) => {
                 {doctor.consultation_fee}
             </div>
             </div>
-            <button className='btn w-full'>Cancel Appointment</button>
+            <button onClick={()=>handleCancel(id)} className='btn w-full'>Cancel Appointment</button>
         </div>
     );
 };
