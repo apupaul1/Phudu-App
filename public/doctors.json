@@ -9,7 +9,7 @@
     "registration_number": "REG20250001",
     "working_place": "Green Life Hospital, Dhaka",
     "availability": ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday"],
-    "consultation_fee": "600 BDT"
+    "consultation_fee": "1600 BDT"
   },
   {
     "id": 2,
@@ -21,7 +21,7 @@
     "registration_number": "REG20250002",
     "working_place": "Ibn Sina Hospital, Dhanmondi",
     "availability": ["Saturday", "Sunday", "Monday", "Tuesday", "Wednesday"],
-    "consultation_fee": "800 BDT"
+    "consultation_fee": "1200 BDT"
   },
   {
     "id": 3,
@@ -45,7 +45,7 @@
     "registration_number": "REG20250004",
     "working_place": "Popular Diagnostic Center, Shantinagar",
     "availability": ["Saturday", "Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
-    "consultation_fee": "700 BDT"
+    "consultation_fee": "1700 BDT"
   },
   {
     "id": 5,
@@ -57,7 +57,7 @@
     "registration_number": "REG20250005",
     "working_place": "Square Hospital, Dhaka",
     "availability": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
-    "consultation_fee": "750 BDT"
+    "consultation_fee": "1550 BDT"
   },
   {
     "id": 6,
@@ -69,7 +69,7 @@
     "registration_number": "REG20250006",
     "working_place": "Shishu Hospital, Dhaka",
     "availability": ["Sunday", "Tuesday", "Thursday"],
-    "consultation_fee": "650 BDT"
+    "consultation_fee": "1400 BDT"
   },
   {
     "id": 7,
@@ -81,7 +81,7 @@
     "registration_number": "REG20250007",
     "working_place": "Bangabandhu Sheikh Mujib Medical University",
     "availability": ["Sunday", "Monday", "Wednesday", "Thursday"],
-    "consultation_fee": "900 BDT"
+    "consultation_fee": "1200 BDT"
   },
   {
     "id": 8,
@@ -93,7 +93,7 @@
     "registration_number": "REG20250008",
     "working_place": "Mental Health Center, Mirpur",
     "availability": ["Saturday", "Sunday", "Monday", "Tuesday"],
-    "consultation_fee": "700 BDT"
+    "consultation_fee": "1100 BDT"
   },
   {
     "id": 9,
@@ -105,7 +105,7 @@
     "registration_number": "REG20250009",
     "working_place": "National Institute of Neurosciences & Hospital",
     "availability": ["Sunday", "Monday", "Wednesday", "Friday"],
-    "consultation_fee": "950 BDT"
+    "consultation_fee": "1050 BDT"
   },
   {
     "id": 10,
@@ -117,7 +117,7 @@
     "registration_number": "REG20250010",
     "working_place": "Central Hospital, Dhaka",
     "availability": ["Saturday", "Monday", "Wednesday", "Thursday"],
-    "consultation_fee": "850 BDT"
+    "consultation_fee": "1800 BDT"
   },
   {
     "id": 11,
@@ -129,7 +129,7 @@
     "registration_number": "REG20250011",
     "working_place": "Ispahani Eye Institute, Dhaka",
     "availability": ["Sunday", "Monday", "Tuesday", "Thursday"],
-    "consultation_fee": "700 BDT"
+    "consultation_fee": "1700 BDT"
   },
   {
     "id": 12,
@@ -141,6 +141,6 @@
     "registration_number": "REG20250012",
     "working_place": "Ahsania Cancer Hospital",
     "availability": ["Sunday", "Tuesday", "Thursday"],
-    "consultation_fee": "1200 BDT"
+    "consultation_fee": "1900 BDT"
   }
 ]
