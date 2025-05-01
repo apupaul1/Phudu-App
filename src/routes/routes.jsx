@@ -18,7 +18,7 @@ const router = createBrowserRouter([
             {
                 path:'/',
                 Component: Home,
-                hydrateFallbackElement: <div className='flex justify-center items-center'>
+                hydrateFallbackElement: <div className='pt-64 text-center flex justify-center items-center'>
                     <span className="flex justify-center loading loading-bars loading-xl "></span>
                 </div>,
                 loader: ()=> fetch('../doctors.json'),
@@ -26,16 +26,25 @@ const router = createBrowserRouter([
             {
                 path:'/doctor/:id',
                 Component: DoctorDetails,
+                hydrateFallbackElement: <div className='pt-64 text-center flex justify-center items-center'>
+                <span className="flex justify-center loading loading-bars loading-xl "></span>
+            </div>,
                 loader:()=> fetch('../doctors.json'),
                 errorElement: <Contact/>,
             },
             {
                 path:'/bookings',
                 Component: AppointmentList,
+                hydrateFallbackElement: <div className='pt-64 text-center flex justify-center items-center'>
+                <span className="flex justify-center loading loading-bars loading-xl "></span>
+            </div>,
             },
             {
                 path:'/blogs',
                 Component: Blogs,
+                hydrateFallbackElement: <div className='pt-64 text-center flex justify-center items-center'>
+                <span className="flex justify-center loading loading-bars loading-xl "></span>
+            </div>,
                 loader:()=>fetch('../blogs.json'),
             },
 
