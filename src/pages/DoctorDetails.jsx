@@ -2,6 +2,8 @@ import React from 'react';
 import { useLoaderData, useParams } from 'react-router';
 import { IoMdInformationCircleOutline } from "react-icons/io";
 import { FaRegRegistered } from "react-icons/fa";
+import { bookAppointment } from '../utilities';
+import { NavLink } from 'react-router';
 
 const DoctorDetails = () => {
     const data = useLoaderData()
@@ -10,6 +12,10 @@ const DoctorDetails = () => {
 
     const today = new Date().toLocaleString('en-US', { weekday: 'long' });
     const isAvailableToday = singleDoctor.availability.includes(today);
+
+    const handleAppointment = ()=>{
+        bookAppointment(singleDoctor)
+    }
 
     return (
         <div className='mx-auto w-11/12 mt-10 mb-16'>
@@ -58,7 +64,9 @@ const DoctorDetails = () => {
                 <button className='btn text-[#FFA000] bg-[#FFA00020] rounded-2xl'><IoMdInformationCircleOutline size={15} /> Due to high patient volume, we are currently accepting appointments for today only. We appreciate your understanding and cooperation.</button>
 
                 <div className='text-center mt-8'>
-                <button className='btn bg-[#176AE5] text-[#FFFFFF] w-full rounded-2xl '>Book Appointment Now</button>
+                    <NavLink to='/bookings'>
+                    <button onClick={handleAppointment} className='btn bg-[#176AE5] text-[#FFFFFF] w-full rounded-2xl' disabled={`${isAvailableToday ?'':'disabled'}`}>Book Appointment Now</button>
+                    </NavLink>
                 </div>
             </div>
         </div>
