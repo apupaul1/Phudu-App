@@ -13,7 +13,7 @@ const DoctorDetails = () => {
     const today = new Date().toLocaleString('en-US', { weekday: 'long' });
     const isAvailableToday = singleDoctor.availability.includes(today);
 
-    const handleAppointment = ()=>{
+    const handleAppointment = () => {
         bookAppointment(singleDoctor)
     }
 
@@ -36,14 +36,14 @@ const DoctorDetails = () => {
                     <hr className='border-dotted' />
                     <p className='my-4 flex items-center gap-3 text-[#0F0F0F70] font-medium text-md'>
                         <FaRegRegistered size={18} />
-                        Reg No: 
+                        Reg No:
                         {singleDoctor.registration_number}
-                        </p>
+                    </p>
                     <hr className='border-dotted' />
                     <div className='flex gap-4 items-center mt-6'>
                         <span className='text-[#0F0F0F] text-sm font-bold'>Availability</span>
                         {
-                            singleDoctor.availability.map((day)=>(
+                            singleDoctor.availability.map((day) => (
                                 <button className='btn btn-outline rounded-3xl bg-[#FFA00010] text-[#FFA000]'>{day}</button>
                             ))
                         }
@@ -51,23 +51,37 @@ const DoctorDetails = () => {
                     <p className='mt-6 text-[#176AE5] font-bold text-sm'><span className='text-[#0F0F0F] text-sm font-bold'>Consultation Fee:</span> {singleDoctor.consultation_fee} <span className='text-[#0F0F0F95]'>(incl. Vat)</span> <span className='font-medium'>Per consultation</span> </p>
                 </div>
             </div>
+            {/* Book an Appointment Section */}
             <div className='p-8 bg-[#FFFFFF] rounded-xl mb-5 space-y-3'>
                 <h2 className='text-center text-[#141414] font-extrabold text-2xl'>Book an Appointment</h2>
-                <hr className='border-dotted'/>
+                <hr className='border-dotted' />
                 <div className='flex justify-between items-center'>
                     <h2 className='text-[#141414] font-bold text-md'>Availability</h2>
                     <button className={`btn rounded-xl ${isAvailableToday ? 'bg-[#09982F20] text-[#09982F] hover:bg-slate-800 hover:text-white ' : 'bg-gray-100 text-gray-500 cursor-not-allowed'}`}>
-                            {isAvailableToday ? 'Doctor Available Today' : 'Not Available'}
-                        </button>
+                        {isAvailableToday ? 'Doctor Available Today' : 'Not Available'}
+                    </button>
                 </div>
-                <hr className='border-dotted'/>
+                <hr className='border-dotted' />
                 <button className='btn text-[#FFA000] bg-[#FFA00020] rounded-2xl'><IoMdInformationCircleOutline size={15} /> Due to high patient volume, we are currently accepting appointments for today only. We appreciate your understanding and cooperation.</button>
 
                 <div className='text-center mt-8'>
-                    <NavLink to='/bookings'>
-                    <button onClick={handleAppointment} className='btn bg-[#176AE5] text-[#FFFFFF] w-full rounded-2xl' disabled={`${isAvailableToday ?'':'disabled'}`}>Book Appointment Now</button>
-                    </NavLink>
+                    {isAvailableToday ? (
+                        <NavLink to='/bookings'>
+                            <button
+                                onClick={handleAppointment}
+                                className='btn bg-[#176AE5] text-[#FFFFFF] w-full rounded-2xl'>
+                                Book Appointment Now
+                            </button>
+                        </NavLink>
+                    ) : (
+                        <button
+                            className='btn bg-gray-200 text-gray-400 w-full rounded-2xl cursor-not-allowed'
+                            disabled>
+                            Not Available Today
+                        </button>
+                    )}
                 </div>
+
             </div>
         </div>
     );

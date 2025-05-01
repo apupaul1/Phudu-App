@@ -18,14 +18,16 @@ const router = createBrowserRouter([
             {
                 path:'/',
                 Component: Home,
-                hydrateFallbackElement: <p>Loading, Please wait.....</p>,
+                hydrateFallbackElement: <div className='flex justify-center items-center'>
+                    <span className="flex justify-center loading loading-bars loading-xl "></span>
+                </div>,
                 loader: ()=> fetch('../doctors.json'),
             },
             {
                 path:'/doctor/:id',
                 Component: DoctorDetails,
                 loader:()=> fetch('../doctors.json'),
-                errorElement: <ErrorPage></ErrorPage>,
+                errorElement: <ErrorPage/>,
             },
             {
                 path:'/bookings',
