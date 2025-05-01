@@ -27,7 +27,7 @@ const router = createBrowserRouter([
                 path:'/doctor/:id',
                 Component: DoctorDetails,
                 loader:()=> fetch('../doctors.json'),
-                errorElement: <ErrorPage/>,
+                errorElement: <Contact/>,
             },
             {
                 path:'/bookings',

@@ -3,7 +3,7 @@ import List from '../Components/List';
 import { cancelAppointment, getAppointments } from '../utilities';
 import EmptyAppointment from './EmptyAppointment';
 import Rechart from '../Components/Rechart';
-import { ToastContainer } from 'react-toastify';
+import { ToastContainer,toast } from 'react-toastify';
 
 const AppointmentList = () => {
      const [displayDoctor, setDisplayDoctor] = useState([])
@@ -15,6 +15,7 @@ const AppointmentList = () => {
      const handleCancel = id =>{
         cancelAppointment(id)
         setDisplayDoctor(getAppointments())
+        toast.error("Appointment Canceled");
 
      }
 

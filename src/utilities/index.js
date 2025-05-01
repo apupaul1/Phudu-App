@@ -7,9 +7,10 @@ export const getAppointments = () =>{
 export const bookAppointment = doctor =>{
     const appointments = getAppointments()
     const isExist = appointments.find(p=>p.id===doctor.id)
-    if(isExist) return console.log("Already Booked");
+    if(isExist) return false;
     appointments.push(doctor)
     localStorage.setItem('appointments', JSON.stringify(appointments))
+    return true
 }
 
 export const cancelAppointment = id => {

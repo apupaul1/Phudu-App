@@ -3,9 +3,11 @@ import { useLoaderData, useParams } from 'react-router';
 import { IoMdInformationCircleOutline } from "react-icons/io";
 import { FaRegRegistered } from "react-icons/fa";
 import { bookAppointment } from '../utilities';
-import { NavLink } from 'react-router';
+import { ToastContainer, toast } from 'react-toastify';
+import { useNavigate } from 'react-router';
 
 const DoctorDetails = () => {
+    const navigate = useNavigate()
     const data = useLoaderData()
     const { id } = useParams()
     const singleDoctor = data.find(doctor => doctor.id === parseInt(id))
@@ -14,7 +16,14 @@ const DoctorDetails = () => {
     const isAvailableToday = singleDoctor.availability.includes(today);
 
     const handleAppointment = () => {
-        bookAppointment(singleDoctor)
+       const success = bookAppointment(singleDoctor)
+       if (!success) {
+        toast.error(`You’ve already booked an appointment with Dr. ${singleDoctor.name}`);
+        return;
+      }
+    
+      toast.success(`Appointment booked with Dr. ${singleDoctor.name}`);
+      navigate('/bookings');
     }
 
     return (
@@ -66,13 +75,11 @@ const DoctorDetails = () => {
 
                 <div className='text-center mt-8'>
                     {isAvailableToday ? (
-                        <NavLink to='/bookings'>
                             <button
                                 onClick={handleAppointment}
-                                className='btn bg-[#176AE5] text-[#FFFFFF] w-full rounded-2xl'>
+                                className='btn bg-[#176AE5] text-[#FFFFFF] w-full rounded-2xl' >
                                 Book Appointment Now
                             </button>
-                        </NavLink>
                     ) : (
                         <button
                             className='btn bg-gray-200 text-gray-400 w-full rounded-2xl cursor-not-allowed'
